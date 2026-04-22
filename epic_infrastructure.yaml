@@ -1,0 +1,51 @@
+app_context: >
+  A shipping business web app for a small operation with a handful of customers.
+  Built with React (Vite + Tailwind) frontend, Node.js (Express) backend,
+  Supabase (Postgres) database. Monorepo. Deployed via Vercel (frontend)
+  and Railway (backend). CI/CD via GitHub Actions.
+
+epic:
+  summary: "Infrastructure & Scaffolding"
+  description: >
+    Set up the foundational infrastructure for the shipping business web app.
+    Success is a fully auto-deployable scaffolding app with CI/CD, code review,
+    and a working monorepo structure.
+
+stories:
+  - summary: "Create GitHub monorepo with branch protection"
+    description: >
+      As a developer, I want a GitHub monorepo with protected main and dev branches
+      so that all changes go through a PR process.
+
+      Acceptance criteria:
+      - Monorepo created with /frontend and /backend directories
+      - main and dev branches exist
+      - Direct push to main is disabled; PR required
+      - At least one approval required to merge
+
+  - summary: "Scaffold React frontend with Vite and Tailwind"
+    # No description — Claude will generate one
+
+  - summary: "Scaffold Node.js backend with Express and health endpoint"
+    # No description — Claude will generate one
+
+  - summary: "Set up Supabase project and connect to backend via env vars"
+    # No description — Claude will generate one
+
+  - summary: "Configure Vercel for frontend auto-deploy on merge to main"
+    # No description — Claude will generate one
+
+  - summary: "Configure Railway for backend auto-deploy on merge to main"
+    # No description — Claude will generate one
+
+  - summary: "Create CLAUDE.md with stack, conventions, and domain context"
+    # No description — Claude will generate one
+
+  - summary: "GitHub Action: run tests on PR open"
+    # No description — Claude will generate one
+
+  - summary: "GitHub Action: Claude-powered PR review comment"
+    # No description — Claude will generate one
+
+  - summary: "Smoke test: PR triggers tests, review comment, merge deploys both apps"
+    # No description — Claude will generate one
